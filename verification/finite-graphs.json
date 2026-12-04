@@ -1,0 +1,16 @@
+{
+  "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "scope": "Theorem 1.1 and common-threshold Corollary 1.2 on arbitrary finite vertex types. All obstruction graphs may have independently chosen finite vertex types.",
+  "command": [
+    "lean",
+    "--root=.",
+    "-DwarningAsError=true",
+    "checks/FiniteGraphStatements.lean"
+  ],
+  "proof_source": "checks/FiniteGraphStatements.lean",
+  "source_sha256": "5136b327e1a28353054d04a13768606af15abd03c790c76aed156c23d3000d3c",
+  "publication_source_sha256": "ffd2f4d9c139fca92f5502d38895fff8fbdc95dcbdfc80ae3f86673373e00c85",
+  "clean_publication_object_sha256": "5015bb5c781f9c32c6664e40ef1bf75d4e300bbc0c22c4707545f061547548c3",
+  "exit_code": 0,
+  "axiom_queries": "'Conformability.FiniteGraphChecks.theorem_1_1_on_finite_graphs' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Conformability.FiniteGraphChecks.corollary_1_2_on_finite_graphs' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Conformability.FiniteGraphChecks.all_copies_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Conformability.FiniteGraphChecks.main_on_arbitrary_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Conformability.FiniteGraphChecks.bound_on_arbitrary_vertices' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Conformability.FiniteGraphChecks.same_threshold_on_arbitrary_vertices' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]"
+}

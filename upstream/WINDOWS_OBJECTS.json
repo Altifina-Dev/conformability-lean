@@ -1,0 +1,305 @@
+{
+  "modules": {
+    "LeanPool.Vizing.Basic": {
+      ".ir": "a7b31ed81ae7021f1043ce3e7c29c1a80f8ed517d342c4ca4cbdfb770d02a854",
+      ".ir.sig": "46e168546b97bae294184952047790b715f292c7f8ff73799b988e5b04367a2a",
+      ".olean": "f9bda2df31b820eb3c87fda7ff3476536995c9dbd097beb69ac50b24b835a687",
+      ".olean.private": "df4f75ad338d0bb7abc1626d96bc0e989aab215d3440fbe8770317f4ed413a02",
+      ".olean.server": "af5b6f475963f723add3650b9dea928943e2546d4bd501b94f5fe11bbf9ad2e1"
+    },
+    "LeanPool.Vizing.Endpoints": {
+      ".ir": "8735cae35e83dd0b7a4ec619f7b49e26d200df73bf52780b733a96cafc8b21c9",
+      ".ir.sig": "53db765119869f48e44d92df5b0d3dd229a75f6410673444847411b95a45f6e6",
+      ".olean": "1ad24dd6c05fb7221ff7b0e0072b7011001bf93ce6f0b686b18e1276a8adaea2",
+      ".olean.private": "dfa4e7064b8004598adc903870d8f8f353971593e365ef335869b5f037510640",
+      ".olean.server": "2ef80303b816f9f6d6f87fa6047dd2b9234b301efd81566f64dbb95ec531c644"
+    },
+    "Overfull.AbsorberPaper": {
+      ".olean": "45fb67e9b64a9aa6925892e11dd1c2258d699389fc9eb1f5536c3d3d8dca0f7e"
+    },
+    "Overfull.Absorption": {
+      ".olean": "de44a249a62d659dceebde25870e4f8d82a31d663dec596c72124fc41878c876"
+    },
+    "Overfull.BipartitePackingHost": {
+      ".olean": "9a8342af8401929d45ca6d8ce69a8e42a6d55b020f25bf38c3f00a80308b69a2"
+    },
+    "Overfull.BipartiteRequests": {
+      ".olean": "5069970d4df6ef15ba1d0e4e0659d45de0411994241c20e1558ff35fa13c1895"
+    },
+    "Overfull.BipartiteWeights": {
+      ".olean": "a3f8f167d0956032c0393a2fd4db3d08896de25a376293ff26e2c8ef92c09fde"
+    },
+    "Overfull.Boundary": {
+      ".olean": "dbc487a29c4fcdce6af95ee140bed66c13be97fa8936b4423b554d843a2f8fed"
+    },
+    "Overfull.BoundedColorSwitch": {
+      ".olean": "bec74df26a5e5bdf3884a847c5abbb02bbe29d5da0e27d8c14d644e56f5b4577"
+    },
+    "Overfull.CirculationAsymptotics": {
+      ".olean": "17897c229278f033fbc54fd52c9550b52ba26f3ad354508bf5dacc66a4770245"
+    },
+    "Overfull.CirculationDegree": {
+      ".olean": "da557649b59126b0117440ce63e98dd47b214c4f1a4670dbcb15ef22af6a957f"
+    },
+    "Overfull.CirculationEndpoints": {
+      ".olean": "1436069b6df20f650a1d8a1cbabd3a46be00283876ccb2f537c6b32f573d7718"
+    },
+    "Overfull.CirculationFrequency": {
+      ".olean": "cb20a723d090d79d62420ede14dd1696234bc7ba787664b182c35cf66e067e9e"
+    },
+    "Overfull.CirculationLoad": {
+      ".olean": "4bff02a9872f7485737c3d8ccfda4214b91b325709239d35704a28e779f81f23"
+    },
+    "Overfull.CirculationParameters": {
+      ".olean": "3363ddffc3e356758b005a3ef3507503857fb2f62d055275cf7bad063d516998"
+    },
+    "Overfull.CirculationPieces": {
+      ".olean": "8fa37ba464610046edbf83e4a50d34e234577b45ebeb951b9669e95e8e99ad94"
+    },
+    "Overfull.CirculationTheorem": {
+      ".olean": "c7b1c1a9cfa1fc899a7ce2eedf7bc6392f7df7b7835125a11cbc2ff87e799add"
+    },
+    "Overfull.Completion": {
+      ".olean": "d0e7b733b815419f16dd63795c7449aaec0c66aef7373b7d119af343426e23bd"
+    },
+    "Overfull.Counting": {
+      ".olean": "125b80fd6b3f469220b68323690075302e4c654c88b07179a59c8b7b769d8e8d"
+    },
+    "Overfull.Cube": {
+      ".olean": "96c06072618a0c154fd194eeca87664b490fc34c58de391f3210f0d2f385c950"
+    },
+    "Overfull.CubeRouting": {
+      ".olean": "d9121f8d50d489236175bc7b760c04b3631d050dc3aa71e02d16be856594dd3e"
+    },
+    "Overfull.DoubleCover": {
+      ".olean": "3ab2088e831aad48a31a68ce21bfaa9b079d6a17091e45a3c2afad0d9133ed22"
+    },
+    "Overfull.Expansion": {
+      ".olean": "258c80320f3bf781a383e1cd3cb96a7050c2b0bb17c36e735a238e0d29226252"
+    },
+    "Overfull.ExpansionWalks": {
+      ".olean": "bf1e6534017f4e4f9fa643fea4bc45eaff39ba56a88445bed7f4203362feccbe"
+    },
+    "Overfull.FormalCirculation": {
+      ".olean": "70d9deee7e90507a6b4ae3e498f4b02d41b60e22d8a416c9cdd716bb6411c61e"
+    },
+    "Overfull.GraphPacking": {
+      ".olean": "8d55e1594e68c94287c606066446d2985b5a2e3d32799da222122f6237f60b74"
+    },
+    "Overfull.HostTrails": {
+      ".olean": "3f3e860b534a886700bf171eac985717b57f912405617d2c4b3ff0caa04e6a36"
+    },
+    "Overfull.IntegralReserve": {
+      ".olean": "673ea7454cb856746bf9c302cf501168b592baf8127a9e653e70cf2f5878e241"
+    },
+    "Overfull.KempeSelection": {
+      ".olean": "5c610eaa55e2f31cbbb0743f5ae7d75df9c3b1546dbd5fd0b002502c5c05b141"
+    },
+    "Overfull.NativeResidualWeights": {
+      ".olean": "2204f0fd0fcff37eed4778aba8e610afe153dc5f070a2cf722cc7aa0f0f50313"
+    },
+    "Overfull.OrdinaryLift": {
+      ".olean": "00fbf5956df2c5dc428240690e33c4fdff5a8f299a57180fabb237213357ca57"
+    },
+    "Overfull.OrdinaryWeights": {
+      ".olean": "78894f50a02f02c5d4ba294a09a117dc2b59b757e652ce11c1afb69512f9048e"
+    },
+    "Overfull.PackingChoice": {
+      ".olean": "0fcea0733820de5021e37fab41c61b9b5697c6aef7ce942ff4b5dce9060370b0"
+    },
+    "Overfull.PackingConcentration": {
+      ".olean": "0c92566a37253c4d5af1c53125c698b326aff927e2c6daf7efe1c1ad61758995"
+    },
+    "Overfull.PackingConstants": {
+      ".olean": "cdab9928a39a3f0022b45602f5bfd8cc361cf4c76fb7002c80237273aa8e8228"
+    },
+    "Overfull.PackingDynamics": {
+      ".olean": "a81f16e79b85b46841fc4cd5626a22538647c9e45704db7df08ebb41da02e247"
+    },
+    "Overfull.PackingEnd": {
+      ".olean": "7a3f51bb33ce336fd7f916acd012ef0d6cec7eb44bf9b5ecbd458d11727ce468"
+    },
+    "Overfull.PackingError": {
+      ".olean": "b2ace7df3900a4d2ae940de3f287c0fb6c076b4e1f0dd1e30943f26313689670"
+    },
+    "Overfull.PackingProcess": {
+      ".olean": "cc8fa70c53ee8c28bd0c06d1a81fe873c2cb848dc13ade5b3bc048029196a858"
+    },
+    "Overfull.PackingStage": {
+      ".olean": "05e112ab06cb3d8cb42ede0d03c15a68c1216d23a9e9ec75990082ddf553d12d"
+    },
+    "Overfull.PackingStep": {
+      ".olean": "728005556c8343640c5ee2bf0af3265de27725c025e1b20c60f47cfbdda0c82c"
+    },
+    "Overfull.PackingTrajectory": {
+      ".olean": "7f910137c32e97d7e76a6f930ee697ba29764e97d42ffca6a93074e088b298e1"
+    },
+    "Overfull.PaletteAfterDeletion": {
+      ".olean": "83bdf8f7c8360ac68b47f4bae5da40a10f5f4db7fbe76207cc0f24509d6e7e95"
+    },
+    "Overfull.PaletteBalance": {
+      ".olean": "9144c2c0c5dd80e4549662409dcd721a085d5505c83e8cd2391da04480b78a63"
+    },
+    "Overfull.PaletteBalanceCounts": {
+      ".olean": "9d8aea4b236a5affea73a1140ef55aedb98a552f5042dbaabf5ffa73861aaa3f"
+    },
+    "Overfull.PaletteBounds": {
+      ".olean": "dba15364f0487c245909b7532af2c85a26eaf20b210bd26e2cfa061b7857ce65"
+    },
+    "Overfull.PaletteCompletionCycle": {
+      ".olean": "621d92430872e9f804ab4bd1181517e105dd106586a116b9c9af5e78260bcd41"
+    },
+    "Overfull.PaletteFinish": {
+      ".olean": "e09191d23e8d6f219c928bb1ade1e35bdbf761d09d6b1e1e936b73f05f0a31be"
+    },
+    "Overfull.PaletteHostBounds": {
+      ".olean": "25d57b46f5ae0313a247e4552c019fec80917915242571d08d0df79290a28405"
+    },
+    "Overfull.PaletteHostReserve": {
+      ".olean": "0f435f606ade8e231ed098f4a7589e4d41d229729b2f6c2e90c89db8b0dffccc"
+    },
+    "Overfull.PaletteNativeAbsorber": {
+      ".olean": "af3d8964195430e33281fda8ce75d029a1effd875a311045193fb81d14ba2835"
+    },
+    "Overfull.PaletteNativeBalance": {
+      ".olean": "a50f7eee4f1276d634eeea26bdc9d3842f8cb495684a8c53b06bd72776ddb4d8"
+    },
+    "Overfull.PalettePackReturn": {
+      ".olean": "6a59a4afffe819c6467686ddcded45e27c87902e5501b144f353eb82558480b5"
+    },
+    "Overfull.PalettePackingApplied": {
+      ".olean": "e4d9e494bdc2e97e4fb5224ed3d5543392ebe0cb0352d309ec974c031eeb1aec"
+    },
+    "Overfull.PalettePackingHost": {
+      ".olean": "ff1056cd8b05339db8b7073ebbe5ddef9ff0f6e66a9a2ed2c3ecc70860450f75"
+    },
+    "Overfull.PalettePackingSchedule": {
+      ".olean": "94936f56e99f9b624ac6b4f715347562f61690a3e34d61ee6817fe6f9d990e97"
+    },
+    "Overfull.PalettePackingWeights": {
+      ".olean": "025d07face84c4a76220665332896a34f7ab27b08dc0ffde7ad1a45ada94e43c"
+    },
+    "Overfull.PaletteProjection": {
+      ".olean": "cfe1bcef441ef97fb2c37ae27aee9874737c1a639ecc4729e44e7af26b93a25b"
+    },
+    "Overfull.PaletteRequests": {
+      ".olean": "d384a0c09bf3a61e417254de4116c76fec01de079f83a0daf61008b27141be00"
+    },
+    "Overfull.PaletteResidual": {
+      ".olean": "f04834abbeb00f3c583dd3126e2a7b861366e2550d34ab42c31bb3fa0d7396a9"
+    },
+    "Overfull.PaletteResourceImage": {
+      ".olean": "1498165d7d2fec772c7b82498f02647e847cc73098e226744cc70e4c8ea32175"
+    },
+    "Overfull.PaletteShape": {
+      ".olean": "21124596cf4c3ac31be32a010ffefa8e905a7a53dc05f7271f56f657db649e24"
+    },
+    "Overfull.PaletteTheorem": {
+      ".olean": "1fa748c1ae5d44394641798f758a1a27ff3c907ff9d95b5a8adbd46b9388d97b"
+    },
+    "Overfull.PaletteTips": {
+      ".olean": "ff536bb9846aa956edc234524fe96b2797e055859a538ca7cfa5c8b5b62d0ece"
+    },
+    "Overfull.PaletteTransport": {
+      ".olean": "f2b670e1ca090c466d9a4b20cbf392cbd5f2f05c168c9d3c026057a5799e520a"
+    },
+    "Overfull.Palettes": {
+      ".olean": "6606d5894183af43c11655f9fe9899beed7ee18bbe6a8fe8c00604e555e3f0fb"
+    },
+    "Overfull.PathAbsorber": {
+      ".olean": "0becf4093efc0d735ecc2e919e6dcc06fde1373ac78c7c1913bc3d994d9ae649"
+    },
+    "Overfull.PhysicalAbsorber": {
+      ".olean": "eb195eb73b38f911888063d2d4502d143f99e3dc8e0cb4ee67d1967dd24e04de"
+    },
+    "Overfull.PhysicalBipartite": {
+      ".olean": "b9f89a568911a673bd5c370c9334cbb5d971776f8eb0f3620a38834755c8f976"
+    },
+    "Overfull.PhysicalBudgets": {
+      ".olean": "2fc09b3221c201d4da8ebcf974563e90a79e0ec082eb5ef69a3c42ef5dfdc2ff"
+    },
+    "Overfull.PhysicalFrame": {
+      ".olean": "e5b33c885ca8f5b3184cab844813adcf697c16b9f086266e9a9e9751a9af5e61"
+    },
+    "Overfull.PhysicalOldDegree": {
+      ".olean": "741835a5940920472f7e73ed9fd96014ce1c47d6c3ed3232b48ecfd801966e9f"
+    },
+    "Overfull.PhysicalPieceCover": {
+      ".olean": "6baf844eae6db146b985d62c49e552e110369e2b48c02ed2ca92c7624fb1d01f"
+    },
+    "Overfull.PhysicalPieces": {
+      ".olean": "2c3f45ac6d9568ba574528c33f728bfb8bbac30e75d0ea3c69d02583bfb2a5c7"
+    },
+    "Overfull.PhysicalUniform": {
+      ".olean": "4059b44cea2afc025bfcbf124f16b1c4a995852b6331b457172a1f2b05d1ff1d"
+    },
+    "Overfull.RandomReserve": {
+      ".olean": "0bea4b3241e86f130bbc5a22c0085e449cc32b389fe6a07fb3f51e759c416367"
+    },
+    "Overfull.ReserveCleanup": {
+      ".olean": "6becb6cc50449f8ef9b690cebf9ff5cf1fd524387d65d7d465920d8b85222bdf"
+    },
+    "Overfull.ReservePacking": {
+      ".olean": "ddb9e09e7e71855747275c4f2b26fbedb6af31c59676273afdb1819b6f3e6d58"
+    },
+    "Overfull.ReserveSizes": {
+      ".olean": "93d06cc57d6d31dd75f5815a680c940cb8f94814b3f08b4e53086b10d2983d84"
+    },
+    "Overfull.ReserveTriangles": {
+      ".olean": "9cce900bc7b6e7048bd462467b1f76ebc37f4a0d0ef66ae2fe8e9b43cac94041"
+    },
+    "Overfull.ResidualPalette": {
+      ".olean": "10225ef3aa8314a8ee8e9d41ade340ff41e7585fe46082e1cb634d341ed48d3f"
+    },
+    "Overfull.SignedBalancing": {
+      ".olean": "d3017952aa10f9b4bd66e766f0ea3bf3c1adb0ba5f5099d9bfd333e645a4f40d"
+    },
+    "Overfull.SignedCorrection": {
+      ".olean": "59408c69850f7db2b3ebdd19e8462174142889c0c3cb867e812d0bc23f85b7fb"
+    },
+    "Overfull.SignedEndCounts": {
+      ".olean": "ff91d6055bfb65217e71305d5773a66c3ad285f5a167bd47af38608f44bb1758"
+    },
+    "Overfull.SignedExact": {
+      ".olean": "66a5b9df17b28cc2e4d8d36a7b3fb5a5e20c8cf96a6cd16b365082221a074554"
+    },
+    "Overfull.SignedPairing": {
+      ".olean": "ba462ce3aa7c62d61b6b9d340dbb4d75762af77a3c33000234f483bb9eccdd10"
+    },
+    "Overfull.SignedSwitchCounts": {
+      ".olean": "1df53167d5e0a2ca4afec5657e32ba100e9df6e10e7e86ee268c4af935559009"
+    },
+    "Overfull.SignedTrail": {
+      ".olean": "316091222a8f68ddfe966c98a27468703fa089d8915d5e65e582b06a62b3c704"
+    },
+    "Overfull.SparsePaletteWeights": {
+      ".olean": "92de2cb82af2e2afdaac327ca141ed7013cca2d037fc1dfde66209a65169d636"
+    },
+    "Overfull.Statements": {
+      ".olean": "37c31000de744908a9f350c10893529e17f4d767e82b03157f951b378c9a03cd"
+    },
+    "Overfull.SwitchAssembly": {
+      ".olean": "d65b19e35dfc09a2368707f3a974e6b3f2ea7540d93f4b1039f0ec0465e77c99"
+    },
+    "Overfull.SwitchAtoms": {
+      ".olean": "de846486979b34c2a362fde26995b97ff90154f87cf94a9a7a7015f100d9ab3f"
+    },
+    "Overfull.SwitchPieces": {
+      ".olean": "a1966ed3cad95e3697727bcabab4c80408b904774ee9a87feb2e6a6d25719b74"
+    },
+    "Overfull.Thresholds": {
+      ".olean": "ce4a37769847f87c14c216d84223cf6b15023bac51db5a5854f1091c8c993edc"
+    },
+    "Overfull.TriangleRemoval": {
+      ".olean": "491fac8ab1c1539aff3c6147941f50fc35fa1d325afcb2cbdcc4d5cc1b07b780"
+    },
+    "Overfull.Walks": {
+      ".olean": "4f84132a1e61b4e31874b9a99f4bf31475cb39cc4440ff5bb10b9b4940c84431"
+    },
+    "Overfull.WeightConstants": {
+      ".olean": "74decf3159eee52d3da72670b3cd3ee2f7c3edf17135828bfb7f4c186e083d4b"
+    }
+  },
+  "overfull_commit": "c9cc8669b7b75c8e002a71966374857ea65efc07",
+  "provenance": "Local companion checkpoint, Lean 4.34.1 x86_64-w64-windows-gnu. Hashes identify the actual binary inputs used in the Windows verification. Source provenance is checked separately."
+}

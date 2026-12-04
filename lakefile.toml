@@ -1,0 +1,11 @@
+name = "conformability"
+version = "0.1.0"
+defaultTargets = ["Conformability"]
+
+[[require]]
+name = "overfull"
+git = "https://github.com/Altifina-Dev/overfull-lean.git"
+rev = "c9cc8669b7b75c8e002a71966374857ea65efc07"
+
+[[lean_lib]]
+name = "Conformability"
